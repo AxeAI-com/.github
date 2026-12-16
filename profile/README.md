@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://axeai.com"><img src="./banner.png" alt="Axe AI: the social and intelligence layer" width="100%"></a>
+  <a href="https://axeai.com"><img src="./banner.png" alt="Axe AI" width="100%"></a>
 </p>
 
 # Axe AI
 
-**The social and intelligence layer.** Your friends, your ideas, and everything you make together.
+**Meet new people. Explore AI and finance together.**
 
 - **Try it:** [axeai.com](https://axeai.com)
 - **Pricing:** free every day, plans from $10: [axeai.com/pricing](https://axeai.com/pricing)
