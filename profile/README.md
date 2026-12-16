@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://axeai.com"><img src="./banner.png" alt="Axe AI · Meet new people. Explore AI and finance together." width="100%"></a>
+  <a href="https://axeai.com"><img src="./banner-axe-ai-3683db0.png" alt="Axe AI · Meet new people. Explore AI and finance together." width="100%"></a>
 </p>
 
 <h1 align="center">Axe AI</h1>
